@@ -17,7 +17,7 @@ module.exports = (req, res) => {
     }
 
     function lcm(a, b){
-        return (a*b)/gcd(a, b)
+        return (a / gcd(a, b)) * b
     }
 
     res.setHeader('Content-Type', 'text/plain; charset=utf-8')
